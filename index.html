@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trie Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Trie Data Structure Visualizer</h1>
+        <input type="text" id="wordInput" placeholder="Enter word or prefix..." />
+        <div class="buttons">
+            <button onclick="insertWord()">Insert</button>
+            <button onclick="searchWord()">Search</button>
+            <button onclick="removeWord()">Remove</button>
+            <button onclick="searchPrefix()">Search Prefix</button>
+        </div>
+        <div id="result"></div>
+        <div id="trieVisualization"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
